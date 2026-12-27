@@ -1,5 +1,7 @@
 # Retail Profitability Analysis: Evaluating Discount Impact, Product Performance, and Regional Inefficiencies
 
+**Project context:** Applied BI project using a Superstore practice dataset. Findings illustrate the supplied transactions, not verified outcomes for an actual client.
+
 > A data-driven analysis of how discounting, product performance, and regional dynamics impact retail profitability.
 
 ---
